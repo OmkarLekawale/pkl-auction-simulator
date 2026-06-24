@@ -1,0 +1,9 @@
+Functions Requirement:
+1. I want to reach the end of the auction when we have final bidder, i want to compete directly against him, after bidding if there is no other bidder then finalize the bid.
+2. I want to see info like my current ranking based on team_score, and i want to see it at any time during my bidding
+3. while bidding my purse should always be visible to me and the role count for each role for my team
+4.
+
+
+
+Need to change the team score function as it is giving lot of points to team consisting of all radiers or all defenders, have to work on this.

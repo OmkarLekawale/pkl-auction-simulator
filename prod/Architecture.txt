@@ -1,0 +1,5 @@
+common net -> team specific head -> num of action softmax
+
+
+common net trained for each team training (it is common to all deceasion taking entities), head will be trained faster compared
+to common net
